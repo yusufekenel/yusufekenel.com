@@ -31,7 +31,7 @@ const en = {
   "focus.hci.title": "Human-Computer Interaction",
   "focus.hci.text": "Improving interfaces with data through heuristic evaluation, KLM, eye tracking and WCAG.",
   "focus.sec.title": "Cybersecurity",
-  "focus.sec.text": "Network security and a defence-oriented mindset, backed by 290 hours of training and three certificates.",
+  "focus.sec.text": "Network security and a defence-oriented mindset, backed by 490 hours of training and three certificates.",
   "focus.data.title": "Data & Digital Strategy",
   "focus.data.text": "Thinking about data analytics, consumer behaviour and digital marketing together.",
 
@@ -161,7 +161,7 @@ const en = {
   "skills.g5": "Languages",
   "skills.lang1": "Arabic · C1",
   "skills.lang2": "English · A2",
-  "skills.secStat": "290 hours of training · 3 certificates",
+  "skills.secStat": "490 hours of training · 3 certificates",
   "skills.t1": "Usability testing",
   "skills.t2": "Eye tracking",
   "skills.t3": "Personas & scenarios",

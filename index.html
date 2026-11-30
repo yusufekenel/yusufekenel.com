@@ -3,318 +3,368 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yusuf Ekenel | Portfolio</title>
+  <title>Yusuf Ekenel | Portfolyo</title>
+  <meta name="description" content="Yusuf Ekenel — Yönetim Bilişim Sistemleri öğrencisi. Artırılmış gerçeklik, insan-bilgisayar etkileşimi ve veri odaklı projeler." />
+  <meta name="theme-color" content="#0b0b0d" />
+  <meta property="og:title" content="Yusuf Ekenel | Portfolyo" />
+  <meta property="og:description" content="Artırılmış gerçeklik, insan-bilgisayar etkileşimi ve veri odaklı projeler." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/ar-lokalizasyon.webp" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff6a1a'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%230b0b0d'%3EYE%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- NAVBAR -->
+  <a class="skip-link" href="#main" data-i18n="skip">İçeriğe geç</a>
 
-  <header class="navbar">
+  <!-- ÜST ÇUBUK -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a href="#home" class="brand" aria-label="Yusuf Ekenel">
+        <span class="brand-mark">YE</span>
+        <span class="brand-name">Yusuf Ekenel</span>
+      </a>
 
-    <div class="logo">
-      Yusuf<span>.</span>
+      <nav class="nav" id="nav" aria-label="Menü">
+        <a href="#about" data-i18n="nav.about">Hakkımda</a>
+        <a href="#projects" data-i18n="nav.projects">Projeler</a>
+        <a href="#skills" data-i18n="nav.skills">Yetkinlikler</a>
+        <a href="#contact" data-i18n="nav.contact">İletişim</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="lang-btn" id="langBtn" type="button" aria-label="Switch to English">EN</button>
+        <a href="cv.pdf" class="btn btn-small btn-solid hide-sm" download data-i18n="cta.cv">CV İndir</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menü">
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
-
-    <nav>
-      <a href="#home">Ana Sayfa</a>
-      <a href="#about">Hakkımda</a>
-      <a href="#projects">Projeler</a>
-      <a href="#courses">Dersler</a>
-      <a href="#blog">Blog</a>
-      <a href="#contact">İletişim</a>
-    </nav>
-
-    <button id="langBtn">EN</button>
-
   </header>
 
-  <!-- HERO -->
+  <main id="main">
 
-  <section id="home" class="hero">
+    <!-- GİRİŞ -->
+    <section id="home" class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
 
-    <div class="hero-text">
+        <div class="hero-text">
+          <p class="eyebrow reveal">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Yönetim Bilişim Sistemleri · İskenderun Teknik Üniversitesi</span>
+          </p>
 
-      <p class="tag">
-        Yönetim Bilişim Sistemleri Öğrencisi
-      </p>
+          <h1 class="reveal" data-i18n="hero.title">Mekânı, veriyi ve kullanıcıyı <em>birbirine bağlayan</em> dijital çözümler geliştiriyorum.</h1>
 
-      <h1>
-        Merhaba, ben
-        <span>Yusuf Ekenel</span>
-      </h1>
+          <p class="lead reveal" data-i18n="hero.lead">Merhaba, ben Yusuf. Unity ile artırılmış gerçeklik uygulamaları geliştiriyor, arayüzleri insan-bilgisayar etkileşimi yöntemleriyle ölçüyor; siber güvenlik ve veri analitiğiyle ilgileniyorum.</p>
 
-      <p class="desc">
-        Siber güvenlik, veri analitiği ve Unity tabanlı artırılmış gerçeklik projeleri üzerine çalışan,
-        modern teknolojilerle kullanıcı odaklı çözümler geliştirmeye odaklanan bir öğrenciyim.
-      </p>
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-solid" data-i18n="cta.projects">Projelerimi gör</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="cta.contact">İletişime geç</a>
+          </div>
 
-      <div class="buttons">
+          <ul class="hero-facts reveal">
+            <li><strong>AR</strong><span data-i18n="hero.fact1">iç mekân navigasyonu</span></li>
+            <li><strong data-i18n="hero.fact2k">İBE</strong><span data-i18n="hero.fact2">kullanılabilirlik denetimi</span></li>
+            <li><strong>Android</strong><span data-i18n="hero.fact3">gerçek cihazda test</span></li>
+          </ul>
+        </div>
 
-        <a href="#projects" class="btn primary">
-          Projelerimi Gör
-        </a>
-
-        <a href="cv.pdf" class="btn secondary" download>
-          CV İndir
-        </a>
+        <figure class="hero-photo reveal">
+          <div class="photo-frame">
+            <img src="assets/img/profil.webp" alt="Yusuf Ekenel" width="720" height="1080" />
+          </div>
+          <figcaption class="photo-chip">
+            <span class="pulse" aria-hidden="true"></span>
+            <span data-i18n="hero.chip">Staj ve proje fırsatlarına açığım</span>
+          </figcaption>
+        </figure>
 
       </div>
+    </section>
 
-    </div>
+    <!-- HAKKIMDA -->
+    <section id="about" class="section">
+      <div class="container about-grid">
 
-    <div class="hero-card">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="about.kicker">01 — Hakkımda</p>
+          <h2 data-i18n="about.title">Teknik bilgiyi kullanıcı deneyimiyle birleştiriyorum.</h2>
+        </div>
 
-      <div class="profile-box">
+        <div class="about-text reveal">
+          <p data-i18n="about.p1">Yönetim Bilişim Sistemleri öğrencisiyim. Bir sorunu önce kullanıcının gözünden anlamayı, sonra onu çalışan ve ölçülebilir bir ürüne dönüştürmeyi seviyorum.</p>
+          <p data-i18n="about.p2">Son projelerimde bir kütüphanenin dijital ikizini çıkarıp telefon kamerasıyla raflara yol gösteren bir AR uygulaması geliştirdim ve bir üniversite web sitesini göz izleme ile bilişsel modelleme yöntemleriyle uçtan uca denetledim.</p>
+        </div>
 
-       <img src="profil.jpeg" alt="Yusuf Ekenel" />
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- ABOUT -->
-
-  <section id="about" class="section">
-
-    <h2>Hakkımda</h2>
-
-    <p>
-      Yönetim Bilişim Sistemleri öğrencisi olarak siber güvenlik, veri analitiği,
-      dijital pazarlama ve Unity tabanlı projelerle ilgileniyorum.
-      Teknik bilgiyi kullanıcı deneyimiyle birleştirerek işlevsel,
-      güvenli ve yenilikçi dijital çözümler üretmeyi hedefliyorum.
-    </p>
-
-    <div class="skills">
-
-      <span>Unity</span>
-      <span>C#</span>
-      <span>Cyber Security</span>
-      <span>Data Analytics</span>
-      <span>Digital Strategy</span>
-      <span>AR Projects</span>
-
-    </div>
-
-  </section>
-
-  <!-- PROJECTS -->
-
-  <section id="projects" class="section">
-
-    <h2>Projeler</h2>
-
-    <div class="project-grid">
-
-      <div class="project-card featured">
-
-        <h3>Indoor Navigation System</h3>
-
-        <p class="school">
-          İskenderun Teknik Üniversitesi Kütüphanesi
-        </p>
-
-        <p>
-          Unity tabanlı kapalı alan navigasyon sistemi.
-          Kullanıcıların kütüphane içerisindeki raflara ve belirli noktalara
-          yönlendirilmesini amaçlayan modern bir yön bulma projesidir.
-        </p>
-
-        <div class="tech">
-
-          <span>Unity</span>
-          <span>C#</span>
-          <span>NavMesh</span>
-          <span>Mobile UI</span>
-
+        <div class="focus-grid">
+          <article class="focus-card reveal">
+            <div class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 2.3L18.7 8 12 11.7 5.3 8 12 4.3ZM5 9.7l6 3.3v6.6l-6-3.3V9.7Zm8 9.9V13l6-3.3v6.6l-6 3.3Z"/></svg>
+            </div>
+            <h3 data-i18n="focus.ar.title">AR ve Unity</h3>
+            <p data-i18n="focus.ar.text">Dijital ikiz, NavMesh ile rota hesaplama ve Android'e optimize mobil AR deneyimleri.</p>
+          </article>
+          <article class="focus-card reveal">
+            <div class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 5C6.5 5 2.7 9.3 1.5 12c1.2 2.7 5 7 10.5 7s9.3-4.3 10.5-7C21.3 9.3 17.5 5 12 5Zm0 11.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Zm0-2.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg>
+            </div>
+            <h3 data-i18n="focus.hci.title">İnsan-Bilgisayar Etkileşimi</h3>
+            <p data-i18n="focus.hci.text">Sezgisel değerlendirme, KLM, göz izleme ve WCAG ile arayüzleri veriye dayanarak iyileştirme.</p>
+          </article>
+          <article class="focus-card reveal">
+            <div class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 1.5 3.5 5v6.2c0 5.2 3.6 10 8.5 11.3 4.9-1.3 8.5-6.1 8.5-11.3V5L12 1.5Zm-1.3 15.2-3.9-3.9 1.4-1.4 2.5 2.5 5.2-5.2 1.4 1.4-6.6 6.6Z"/></svg>
+            </div>
+            <h3 data-i18n="focus.sec.title">Siber Güvenlik</h3>
+            <p data-i18n="focus.sec.text">Ağ güvenliği, güvenlik farkındalığı ve savunma odaklı bakış açısı.</p>
+          </article>
+          <article class="focus-card reveal">
+            <div class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 20V10h3v10H4Zm6.5 0V4h3v16h-3ZM17 20v-7h3v7h-3Z"/></svg>
+            </div>
+            <h3 data-i18n="focus.data.title">Veri ve Dijital Strateji</h3>
+            <p data-i18n="focus.data.text">Veri analitiği, tüketici davranışı ve dijital pazarlamayı birlikte düşünmek.</p>
+          </article>
         </div>
 
       </div>
+    </section>
 
-      <div class="project-card">
+    <!-- PROJELER -->
+    <section id="projects" class="section section-projects">
+      <div class="container">
 
-        <h3>Cyber Security Learning</h3>
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="projects.kicker">02 — Projeler</p>
+          <h2 data-i18n="projects.title">Seçilmiş çalışmalar</h2>
+          <p class="section-sub" data-i18n="projects.sub">Bir problemden başlayıp ölçülebilir bir sonuca giden iki proje.</p>
+        </div>
 
-        <p>
-          Siber güvenlik ve bilgisayar ağları alanında eğitim sürecinde geliştirilen analiz,
-          güvenlik farkındalığı ve savunma odaklı çalışmalar.
-        </p>
+        <!-- PROJE 1: AR NAVİGASYON -->
+        <article class="case reveal" aria-labelledby="case1-title">
+          <div class="case-media">
+            <figure class="shot shot-main">
+              <img src="assets/img/ar-lokalizasyon.webp" alt="Kütüphane koridorunda AR navigasyon: Localization Success ve 6 m kaldı göstergesi" width="1178" height="541" loading="lazy" />
+            </figure>
+            <figure class="shot">
+              <img src="assets/img/ar-rota.webp" alt="Dijital ikiz üzerinde raf numaralı rota görünümü" width="1174" height="377" loading="lazy" />
+            </figure>
+            <figure class="shot">
+              <img src="assets/img/ar-varis.webp" alt="Hedef rafa (43-44) varış ve raf etiketleri" width="1178" height="534" loading="lazy" />
+            </figure>
+          </div>
+
+          <div class="case-body">
+            <div class="case-meta">
+              <span class="badge badge-accent" data-i18n="case1.badge">Artırılmış Gerçeklik</span>
+              <span class="meta-text" data-i18n="case1.meta">Haziran 2026 · 2 kişilik ekip</span>
+            </div>
+
+            <h3 id="case1-title" data-i18n="case1.title">İSTE Kütüphanesi AR İç Mekân Navigasyonu</h3>
+
+            <p class="case-lead" data-i18n="case1.lead">GPS'in kapalı alanda çalışmadığı bir kütüphanede, kullanıcıyı telefon kamerasıyla aradığı rafa yönlendiren Unity tabanlı AR uygulaması.</p>
+
+            <div class="case-columns">
+              <div>
+                <h4 data-i18n="label.problem">Problem</h4>
+                <p data-i18n="case1.problem">Büyüyen kütüphanede belirli bir rafı bulmak zaman alıyor; GPS sinyali binanın içinde kayboluyor.</p>
+              </div>
+              <div>
+                <h4 data-i18n="label.solution">Çözüm</h4>
+                <p data-i18n="case1.solution">Salonlar Lidar/XGRID ile taranıp MultiSet'te dijital ikize dönüştürüldü. Unity NavMesh en kısa rotayı hesaplıyor, oklar kamerada zemine çiziliyor.</p>
+              </div>
+              <div>
+                <h4 data-i18n="label.result">Sonuç</h4>
+                <p data-i18n="case1.result">Android APK kütüphanede gerçek cihazlarla test edildi; kullanıcı hedef rafa kopukluk yaşamadan ulaşabiliyor.</p>
+              </div>
+            </div>
+
+            <details class="case-details">
+              <summary data-i18n="case1.detailsTitle">Mühendislik notları: karşılaşılan sorunlar ve çözümler</summary>
+              <ul class="fix-list">
+                <li>
+                  <span class="fix-from" data-i18n="case1.fix1a">Model ölçeği gerçek dünyayla uyuşmuyor</span>
+                  <span class="fix-arrow" aria-hidden="true">→</span>
+                  <span class="fix-to" data-i18n="case1.fix1b">1 birim = 1 metre, 1:1 eşleme</span>
+                </li>
+                <li>
+                  <span class="fix-from" data-i18n="case1.fix2a">Oklar rafların içinden geçiyor (Agent Radius 0.15)</span>
+                  <span class="fix-arrow" aria-hidden="true">→</span>
+                  <span class="fix-to" data-i18n="case1.fix2b">Radius 0.35, NavMesh yeniden hesaplandı</span>
+                </li>
+                <li>
+                  <span class="fix-from" data-i18n="case1.fix3a">Vulkan grafik API'si çakışması</span>
+                  <span class="fix-arrow" aria-hidden="true">→</span>
+                  <span class="fix-to" data-i18n="case1.fix3b">Kararlı OpenGLES3'e geçiş</span>
+                </li>
+                <li>
+                  <span class="fix-from" data-i18n="case1.fix4a">Türkçe karakterli dosya yolunda derleme hatası</span>
+                  <span class="fix-arrow" aria-hidden="true">→</span>
+                  <span class="fix-to" data-i18n="case1.fix4b">ASCII kök dizin, Gradle önbelleği temizliği</span>
+                </li>
+                <li>
+                  <span class="fix-from" data-i18n="case1.fix5a">Kamera izni yok, sonsuz "Localizing…"</span>
+                  <span class="fix-arrow" aria-hidden="true">→</span>
+                  <span class="fix-to" data-i18n="case1.fix5b">Custom AndroidManifest ile kamera izni</span>
+                </li>
+              </ul>
+            </details>
+
+            <ul class="tags">
+              <li>Unity</li><li>C#</li><li>NavMesh</li><li>MultiSet SDK (VPS)</li><li>Lidar / XGRID</li><li>Android · Gradle</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- PROJE 2: İBE DENETİMİ -->
+        <article class="case case-reverse reveal" aria-labelledby="case2-title">
+          <div class="case-media case-data">
+            <div class="data-card data-wide">
+              <p class="data-label" data-i18n="case2.chartTitle">Yemekhane menüsüne ulaşma süresi (Görev 1)</p>
+              <div class="bar-row">
+                <span class="bar-name" data-i18n="case2.barKlm">KLM ideal</span>
+                <div class="bar"><span class="bar-fill bar-ideal" style="--w: 20.4%"></span></div>
+                <span class="bar-value">5.0 <span data-i18n="unit.s">sn</span></span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-name" data-i18n="case2.barReal">Gerçek kullanıcı</span>
+                <div class="bar"><span class="bar-fill bar-real" style="--w: 100%"></span></div>
+                <span class="bar-value">24.5 <span data-i18n="unit.s">sn</span></span>
+              </div>
+              <p class="data-note" data-i18n="case2.chartNote">Teorik model ile gerçek performans arasında yaklaşık %390 sapma.</p>
+            </div>
+
+            <div class="data-card">
+              <p class="data-big">8.2<small data-i18n="unit.s">sn</small></p>
+              <p class="data-label" data-i18n="case2.stat1">butona ilk odaklanma süresi (göz izleme)</p>
+            </div>
+            <div class="data-card">
+              <p class="data-big">4–5<small data-i18n="unit.s">sn</small></p>
+              <p class="data-label" data-i18n="case2.stat2">menü geçişi başına karar süresi (KLM: 1.35 sn)</p>
+            </div>
+            <div class="data-card">
+              <p class="data-big">3 · 5</p>
+              <p class="data-label" data-i18n="case2.stat3">persona · görev senaryosu</p>
+            </div>
+            <div class="data-card">
+              <p class="data-big">4.5:1</p>
+              <p class="data-label" data-i18n="case2.stat4">önerilen en düşük kontrast oranı</p>
+            </div>
+          </div>
+
+          <div class="case-body">
+            <div class="case-meta">
+              <span class="badge badge-cool" data-i18n="case2.badge">UX Araştırması</span>
+              <span class="meta-text" data-i18n="case2.meta">Mayıs 2026 · 4 kişilik ekip</span>
+            </div>
+
+            <h3 id="case2-title" data-i18n="case2.title">iste.edu.tr Kullanılabilirlik ve Tasarım Denetimi</h3>
+
+            <p class="case-lead" data-i18n="case2.lead">Üniversitenin kurumsal web sitesini İnsan-Bilgisayar Etkileşimi standartlarına göre; uzman değerlendirmesi, bilişsel modelleme ve göz izleme laboratuvarı verileriyle denetleyen rapor.</p>
+
+            <div class="case-columns">
+              <div>
+                <h4 data-i18n="label.method">Yöntem</h4>
+                <p data-i18n="case2.method">Shneiderman'ın 8 altın kuralı, Nielsen'in 10 ilkesi, Norman'ın etkileşim döngüsü, Gestalt/PARC ve WCAG 2.1 denetimi; KLM ve CogTool ile süre tahmini; göz izleme ve sesli düşünme protokolü.</p>
+              </div>
+              <div>
+                <h4 data-i18n="label.findings">Bulgular</h4>
+                <p data-i18n="case2.findings">4 seviyeye inen menüler, geri bildirim vermeyen arama, durdurulamayan duyuru slider'ı, eksik breadcrumb ve mobilde birbirine çok yakın bağlantılar.</p>
+              </div>
+              <div>
+                <h4 data-i18n="label.recommend">Öneriler</h4>
+                <p data-i18n="case2.recommend">Menü derinliğini en fazla 2 seviyeye indirmek, birimleri kullanıcının diliyle adlandırmak, büyük harfli başlıkları bırakmak ve kontrastı en az 4.5:1'e çıkarmak.</p>
+              </div>
+            </div>
+
+            <ul class="tags">
+              <li data-i18n="case2.tag1">Sezgisel değerlendirme</li><li>KLM</li><li>CogTool</li><li data-i18n="case2.tag2">Göz izleme</li><li>WCAG 2.1</li><li data-i18n="case2.tag3">Persona</li>
+            </ul>
+          </div>
+        </article>
 
       </div>
+    </section>
 
-      <div class="project-card">
+    <!-- YETKİNLİKLER -->
+    <section id="skills" class="section">
+      <div class="container">
 
-        <h3>Data & Digital Strategy</h3>
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="skills.kicker">03 — Yetkinlikler</p>
+          <h2 data-i18n="skills.title">Araç kutusu</h2>
+        </div>
 
-        <p>
-          Veri analitiği, tüketici davranışları ve dijital strateji alanlarını
-          birleştiren akademik ve kişisel gelişim çalışmaları.
-        </p>
+        <div class="skill-grid">
+          <div class="skill-group reveal">
+            <h3 data-i18n="skills.g1">Geliştirme</h3>
+            <ul class="tags">
+              <li>Unity</li><li>C#</li><li>NavMesh</li><li>AR / VPS</li><li>Android</li><li>HTML · CSS · JS</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3 data-i18n="skills.g2">UX ve Araştırma</h3>
+            <ul class="tags">
+              <li data-i18n="skills.t1">Kullanılabilirlik testi</li><li data-i18n="skills.t2">Göz izleme</li><li>KLM · CogTool</li><li>WCAG</li><li data-i18n="skills.t3">Persona ve senaryo</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3 data-i18n="skills.g3">Veri ve Güvenlik</h3>
+            <ul class="tags">
+              <li data-i18n="skills.t4">Veri analitiği</li><li data-i18n="skills.t5">Ağ güvenliği</li><li data-i18n="skills.t6">Dijital strateji</li>
+            </ul>
+          </div>
+        </div>
 
       </div>
+    </section>
 
+    <!-- İLETİŞİM -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="kicker" data-i18n="contact.kicker">04 — İletişim</p>
+          <h2 data-i18n="contact.title">Birlikte bir şey üretelim.</h2>
+          <p data-i18n="contact.text">Staj, proje ya da sadece bir fikir için bana yazabilirsin; en kısa sürede dönüş yaparım.</p>
+
+          <div class="contact-actions">
+            <a class="btn btn-solid" href="mailto:yekenel334@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3V5Zm2 2v.4l7 4.6 7-4.6V7H5Zm14 2.8-7 4.6-7-4.6V17h14V9.8Z"/></svg>
+              <span>yekenel334@gmail.com</span>
+            </a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/yusuf-ekenel-238a72304/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM3 8.5h3V21H3V8.5Zm5 0h2.9v1.7h.1c.4-.8 1.4-1.9 3.3-1.9 3.5 0 4.2 2.3 4.2 5.3V21h-3v-6.6c0-1.6 0-3.6-2.2-3.6s-2.5 1.7-2.5 3.5V21H8V8.5Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/yusufekenel" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a class="btn btn-ghost" href="cv.pdf" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16l-5.7-5.7 1.4-1.4 3.3 3.3V3ZM4 19h16v2H4v-2Z"/></svg>
+              <span data-i18n="cta.cv">CV İndir</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Yusuf Ekenel</p>
+      <a href="#home" class="to-top" data-i18n="footer.top">Başa dön ↑</a>
     </div>
-
-  </section>
-
-  <!-- COURSES -->
-
-  <section id="courses" class="section">
-
-    <h2>Akademik Yolculuk</h2>
-
-    <p class="course-desc">
-      Yönetim Bilişim Sistemleri eğitim sürecimde aldığım derslerden bazıları.
-    </p>
-
-    <div class="semester-grid">
-
-      <div class="semester-card">
-
-        <h3>2023-2024 Güz</h3>
-
-        <ul>
-          <li>Algoritmalara Giriş</li>
-          <li>Ekonomi I</li>
-          <li>İşletme Bilimine Giriş</li>
-          <li>Matematik I</li>
-          <li>Türk Dili I</li>
-          <li>Teknoloji Okuryazarlığı</li>
-        </ul>
-
-      </div>
-
-      <div class="semester-card">
-
-        <h3>2023-2024 Bahar</h3>
-
-        <ul>
-          <li>Programlamaya Giriş</li>
-          <li>Matematik II</li>
-          <li>Yönetim Bilişim Sistemleri</li>
-          <li>Ekonomi II</li>
-          <li>Analitik Yazı ve İletişim</li>
-        </ul>
-
-      </div>
-
-      <div class="semester-card">
-
-        <h3>2024-2025 Güz</h3>
-
-        <ul>
-          <li>Veri Tabanı Yönetim Sistemleri</li>
-          <li>İstatistik</li>
-          <li>Sistem Analizi ve Tasarımı</li>
-          <li>Üretim Yönetimi</li>
-          <li>Görsel Programlama</li>
-        </ul>
-
-      </div>
-
-      <div class="semester-card">
-
-        <h3>2024-2025 Bahar</h3>
-
-        <ul>
-          <li>Ağ Yönetimi ve Bilgi Güvenliği</li>
-          <li>Nesne Tabanlı Programlama</li>
-          <li>Dijital Pazarlama ve E-Ticaret</li>
-          <li>Bilişim Projesi Yönetimi</li>
-        </ul>
-
-      </div>
-
-      <div class="semester-card">
-
-        <h3>2025-2026 Güz</h3>
-
-        <ul>
-          <li>Açık Kaynak İşletim Sistemleri</li>
-          <li>Veri Madenciliği</li>
-          <li>Nöropazarlama</li>
-          <li>Yöneylem Araştırması I</li>
-        </ul>
-
-      </div>
-
-      <div class="semester-card">
-
-        <h3>2025-2026 Bahar</h3>
-
-        <ul>
-          <li>Makine Öğrenmesi</li>
-          <li>Web Tasarımı ve İnternet Programlama</li>
-          <li>Karışık Gerçeklik Uygulamaları</li>
-          <li>İnsan-Bilgisayar Etkileşimi</li>
-        </ul>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- BLOG -->
-
-  <section id="blog" class="section">
-
-    <h2>Blog</h2>
-
-    <div class="blog-card">
-
-      <h3>Yakında</h3>
-
-      <p>
-        Unity, siber güvenlik, veri analitiği ve proje geliştirme süreçlerim hakkında yazılar burada paylaşılacak.
-      </p>
-
-    </div>
-
-  </section>
-
-  <!-- CONTACT -->
-
-  <section id="contact" class="section contact">
-
-    <h2>İletişim</h2>
-
-    <p>
-      Benimle iletişime geçmek için aşağıdaki bağlantıları kullanabilirsin.
-    </p>
-
-    <div class="contact-links">
-
-      <a href="mailto:yekenel334@gmail.com">
-        Mail
-      </a>
-
-      <a href="https://www.linkedin.com/in/yusuf-ekenel-238a72304/" target="_blank">
-        LinkedIn
-      </a>
-
-    </div>
-
-  </section>
-
-  <!-- FOOTER -->
-
-  <footer>
-
-    <p>
-      © 2026 Yusuf Ekenel. Tüm hakları saklıdır.
-    </p>
-
   </footer>
 
   <script src="script.js"></script>
-
 </body>
 </html>

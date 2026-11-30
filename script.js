@@ -1,27 +1,226 @@
-const langBtn = document.getElementById("langBtn");
+// Yusuf Ekenel — portfolyo etkileşimleri
+document.documentElement.classList.add("js");
 
-let currentLang = "tr";
+// ===== Dil (TR / EN) =====
+// Türkçe metinler doğrudan HTML'den okunur; burada yalnızca İngilizce karşılıklar durur.
+const en = {
+  "skip": "Skip to content",
+  "nav.about": "About",
+  "nav.projects": "Projects",
+  "nav.skills": "Skills",
+  "nav.contact": "Contact",
+  "cta.cv": "Download CV",
+  "cta.projects": "See my work",
+  "cta.contact": "Get in touch",
+
+  "hero.eyebrow": "Management Information Systems · Iskenderun Technical University",
+  "hero.title": "I build digital solutions that <em>connect space, data and people</em>.",
+  "hero.lead": "Hi, I'm Yusuf. I develop augmented reality apps with Unity, measure interfaces with human-computer interaction methods, and I'm interested in cybersecurity and data analytics.",
+  "hero.fact1": "indoor navigation",
+  "hero.fact2k": "HCI",
+  "hero.fact2": "usability audit",
+  "hero.fact3": "tested on real devices",
+  "hero.chip": "Open to internships and projects",
+
+  "about.kicker": "01 — About",
+  "about.title": "I combine technical knowledge with user experience.",
+  "about.p1": "I'm a Management Information Systems student. I like to understand a problem from the user's point of view first, then turn it into a working, measurable product.",
+  "about.p2": "In my recent projects I built an AR app that creates a digital twin of a library and guides people to shelves through the phone camera, and I audited a university website end to end with eye tracking and cognitive modelling.",
+  "focus.ar.title": "AR & Unity",
+  "focus.ar.text": "Digital twins, NavMesh route calculation and mobile AR experiences optimised for Android.",
+  "focus.hci.title": "Human-Computer Interaction",
+  "focus.hci.text": "Improving interfaces with data through heuristic evaluation, KLM, eye tracking and WCAG.",
+  "focus.sec.title": "Cybersecurity",
+  "focus.sec.text": "Network security, security awareness and a defence-oriented mindset.",
+  "focus.data.title": "Data & Digital Strategy",
+  "focus.data.text": "Thinking about data analytics, consumer behaviour and digital marketing together.",
+
+  "projects.kicker": "02 — Projects",
+  "projects.title": "Selected work",
+  "projects.sub": "Two projects that start from a problem and end with a measurable result.",
+
+  "case1.badge": "Augmented Reality",
+  "case1.meta": "June 2026 · team of 2",
+  "case1.title": "AR Indoor Navigation for the ISTE Library",
+  "case1.lead": "A Unity-based AR app that guides visitors to the shelf they are looking for through the phone camera, in a library where GPS doesn't work indoors.",
+  "label.problem": "Problem",
+  "label.solution": "Solution",
+  "label.result": "Result",
+  "case1.problem": "Finding a specific shelf in a growing library takes time, and GPS signal is lost inside the building.",
+  "case1.solution": "The reading halls were scanned with Lidar/XGRID and turned into a digital twin on MultiSet. Unity NavMesh calculates the shortest route and arrows are drawn on the floor in the camera view.",
+  "case1.result": "The Android APK was tested in the library on real devices; users reach the target shelf without losing tracking.",
+  "case1.detailsTitle": "Engineering notes: problems and fixes",
+  "case1.fix1a": "Model scale didn't match the real world",
+  "case1.fix1b": "1 unit = 1 metre, 1:1 mapping",
+  "case1.fix2a": "Arrows passed through shelves (Agent Radius 0.15)",
+  "case1.fix2b": "Radius 0.35, NavMesh re-baked",
+  "case1.fix3a": "Vulkan graphics API conflict",
+  "case1.fix3b": "Switched to stable OpenGLES3",
+  "case1.fix4a": "Build failed on a path with Turkish characters",
+  "case1.fix4b": "ASCII root folder, cleared Gradle cache",
+  "case1.fix5a": "No camera permission, endless \"Localizing…\"",
+  "case1.fix5b": "Camera permission via custom AndroidManifest",
+
+  "case2.chartTitle": "Time to reach the cafeteria menu (Task 1)",
+  "case2.barKlm": "KLM ideal",
+  "case2.barReal": "Real users",
+  "unit.s": "s",
+  "case2.chartNote": "About a 390% gap between the theoretical model and real performance.",
+  "case2.stat1": "time to first fixation on the button (eye tracking)",
+  "case2.stat2": "decision time per menu step (KLM: 1.35 s)",
+  "case2.stat3": "personas · task scenarios",
+  "case2.stat4": "recommended minimum contrast ratio",
+  "case2.badge": "UX Research",
+  "case2.meta": "May 2026 · team of 4",
+  "case2.title": "iste.edu.tr Usability & Design Audit",
+  "case2.lead": "A report auditing the university's website against Human-Computer Interaction standards, using expert review, cognitive modelling and eye-tracking lab data.",
+  "label.method": "Method",
+  "label.findings": "Findings",
+  "label.recommend": "Recommendations",
+  "case2.method": "Shneiderman's 8 golden rules, Nielsen's 10 heuristics, Norman's interaction cycle, Gestalt/PARC and WCAG 2.1 review; time estimates with KLM and CogTool; eye tracking and think-aloud protocol.",
+  "case2.findings": "Menus nested four levels deep, search without feedback, an announcement slider that can't be paused, missing breadcrumbs and links placed too close together on mobile.",
+  "case2.recommend": "Limit menu depth to two levels, name units in the users' language, drop all-caps headings and raise contrast to at least 4.5:1.",
+  "case2.tag1": "Heuristic evaluation",
+  "case2.tag2": "Eye tracking",
+  "case2.tag3": "Personas",
+
+  "skills.kicker": "03 — Skills",
+  "skills.title": "Toolbox",
+  "skills.g1": "Development",
+  "skills.g2": "UX & Research",
+  "skills.g3": "Data & Security",
+  "skills.t1": "Usability testing",
+  "skills.t2": "Eye tracking",
+  "skills.t3": "Personas & scenarios",
+  "skills.t4": "Data analytics",
+  "skills.t5": "Network security",
+  "skills.t6": "Digital strategy",
+
+  "contact.kicker": "04 — Contact",
+  "contact.title": "Let's build something together.",
+  "contact.text": "Write to me about an internship, a project or just an idea; I'll get back to you as soon as I can.",
+  "footer.top": "Back to top ↑"
+};
+
+const LANG_KEY = "ye-lang";
+const langBtn = document.getElementById("langBtn");
+const i18nNodes = document.querySelectorAll("[data-i18n]");
+const tr = {};
+
+i18nNodes.forEach((node) => {
+  const key = node.dataset.i18n;
+  if (!(key in tr)) tr[key] = node.innerHTML;
+});
+
+function applyLang(lang) {
+  const dict = lang === "en" ? en : tr;
+  i18nNodes.forEach((node) => {
+    const value = dict[node.dataset.i18n];
+    if (value !== undefined) node.innerHTML = value;
+  });
+  document.documentElement.lang = lang;
+  langBtn.textContent = lang === "en" ? "TR" : "EN";
+  langBtn.setAttribute("aria-label", lang === "en" ? "Türkçeye geç" : "Switch to English");
+  document.title = lang === "en" ? "Yusuf Ekenel | Portfolio" : "Yusuf Ekenel | Portfolyo";
+}
+
+function readLang() {
+  try {
+    return localStorage.getItem(LANG_KEY);
+  } catch (e) {
+    return null;
+  }
+}
+
+function saveLang(lang) {
+  try {
+    localStorage.setItem(LANG_KEY, lang);
+  } catch (e) {
+    // Depolama kapalıysa dil yalnızca bu oturumda geçerli olur.
+  }
+}
+
+let currentLang = readLang() === "en" ? "en" : "tr";
+if (currentLang === "en") applyLang("en");
 
 langBtn.addEventListener("click", () => {
-  if (currentLang === "tr") {
-    document.querySelector(".tag").innerText = "Management Information Systems Student";
-    document.querySelector("h1").innerHTML = "Hi, I'm <span>Yusuf Ekenel</span>";
-    document.querySelector(".desc").innerText =
-      "I am a student focused on cybersecurity, data analytics, and Unity-based augmented reality projects. I aim to develop secure, functional, and user-centered digital solutions.";
-
-    document.querySelector("#about h2").innerText = "About Me";
-    document.querySelector("#about p").innerText =
-      "As a Management Information Systems student, I am interested in cybersecurity, data analytics, digital marketing, and Unity-based projects. My goal is to combine technical knowledge with user experience to create functional and innovative digital solutions.";
-
-    document.querySelector("#projects h2").innerText = "Projects";
-    document.querySelector("#blog h2").innerText = "Blog";
-    document.querySelector("#contact h2").innerText = "Contact";
-    document.querySelector("#contact p").innerText =
-      "You can contact me through the links below.";
-
-    langBtn.innerText = "TR";
-    currentLang = "en";
-  } else {
-    location.reload();
-  }
+  currentLang = currentLang === "tr" ? "en" : "tr";
+  applyLang(currentLang);
+  saveLang(currentLang);
 });
+
+// ===== Mobil menü =====
+const menuBtn = document.getElementById("menuBtn");
+const nav = document.getElementById("nav");
+
+function setMenu(open) {
+  nav.classList.toggle("open", open);
+  menuBtn.setAttribute("aria-expanded", String(open));
+}
+
+menuBtn.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setMenu(false)));
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") setMenu(false);
+});
+
+// ===== Kaydırınca üst çubuk =====
+const topbar = document.getElementById("topbar");
+function onScroll() {
+  topbar.classList.toggle("scrolled", window.scrollY > 12);
+}
+onScroll();
+window.addEventListener("scroll", onScroll, { passive: true });
+
+// ===== Görünür olunca beliren öğeler =====
+const revealNodes = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-visible");
+        revealObserver.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+  );
+  revealNodes.forEach((node) => revealObserver.observe(node));
+} else {
+  revealNodes.forEach((node) => node.classList.add("is-visible"));
+}
+
+// ===== Menüde etkin bölüm =====
+const navLinks = [...nav.querySelectorAll("a")];
+const sections = navLinks
+  .map((link) => document.querySelector(link.getAttribute("href")))
+  .filter(Boolean);
+
+if ("IntersectionObserver" in window) {
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach((link) =>
+          link.classList.toggle("active", link.getAttribute("href") === "#" + entry.target.id)
+        );
+      });
+    },
+    { rootMargin: "-45% 0px -50% 0px" }
+  );
+  sections.forEach((section) => sectionObserver.observe(section));
+
+  // Son bölüm kısa olduğu için sayfanın sonuna gelince onu etkin yap.
+  window.addEventListener(
+    "scroll",
+    () => {
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+      if (!atBottom) return;
+      navLinks.forEach((link, index) => link.classList.toggle("active", index === navLinks.length - 1));
+    },
+    { passive: true }
+  );
+}
+
+// ===== Yıl =====
+document.getElementById("year").textContent = new Date().getFullYear();

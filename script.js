@@ -37,7 +37,7 @@ const en = {
 
   "projects.kicker": "02 — Projects",
   "projects.title": "Selected work",
-  "projects.sub": "Two projects that start from a problem and end with a measurable result.",
+  "projects.sub": "Projects that start from a problem and end with a measurable result.",
 
   "case1.badge": "Augmented Reality",
   "case1.meta": "June 2026 · team of 2",
@@ -83,6 +83,22 @@ const en = {
   "case2.tag1": "Heuristic evaluation",
   "case2.tag2": "Eye tracking",
   "case2.tag3": "Personas",
+
+  "case3.shot1": "Sign in",
+  "case3.shot2": "Student list",
+  "case3.shot3": "Staff view",
+  "case3.shot4": "Resolved notice",
+  "case3.shotNote": "Screens were captured with the app's demo data; names and records are examples.",
+  "case3.badge": "In development",
+  "case3.meta": "Oct 2026 – ongoing · team of 7",
+  "case3.title": "Campus Issue Reporting System",
+  "case3.lead": "A mobile app where students report broken equipment, cleaning or security issues on campus with a photo and location, and staff claim and resolve them. I'm responsible for the mobile app in the team.",
+  "label.built": "What I built",
+  "label.process": "How we work",
+  "label.status": "Status",
+  "case3.built": "Sign-in with an encrypted session, creating reports with photo + GPS location, lists that load as you scroll, the Claim / Resolve flow and category filter for staff, and \"your report was resolved\" notifications.",
+  "case3.process": "Every feature is built test-first, in pull requests of at most 300 lines that go through code review. The app has more than 200 automated tests plus accessibility checks.",
+  "case3.status": "The app works end to end with demo data and has been tried on a real phone. Work on the server connection and the live environment is ongoing.",
 
   "skills.kicker": "03 — Skills",
   "skills.title": "Toolbox",

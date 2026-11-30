@@ -1111,6 +1111,26 @@ h2 {
   margin-bottom: 20px;
 }
 
+.edu-card {
+  padding: 22px 24px;
+  margin-bottom: 32px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.edu-card h4 {
+  font-family: var(--display);
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.edu-card .timeline-org {
+  margin-bottom: 0;
+}
+
 .timeline {
   list-style: none;
   position: relative;

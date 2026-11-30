@@ -967,6 +967,101 @@ h2 {
   font-variant-numeric: tabular-nums;
 }
 
+/* ===== Gelecek projeler ===== */
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.plan-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  transition: border-color 0.3s, transform 0.3s var(--ease);
+}
+
+.plan-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 106, 26, 0.4);
+}
+
+.plan-art {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background: #0b0b0d;
+}
+
+.plan-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+
+.plan-card:hover .plan-art img {
+  transform: scale(1.04);
+}
+
+.plan-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 22px 24px 24px;
+}
+
+.plan-body .case-meta {
+  margin-bottom: 14px;
+}
+
+.plan-body h3 {
+  font-family: var(--display);
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.plan-body p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.plan-body .tags {
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.badge-plan {
+  border: 1px dashed rgba(122, 162, 255, 0.6);
+  color: var(--cool);
+}
+
+.badge-side {
+  border: 1px dashed rgba(255, 106, 26, 0.6);
+  color: var(--accent);
+}
+
+.plan-note {
+  margin-top: 20px;
+  font-size: 12.5px;
+  color: var(--faint);
+}
+
+.plan-note a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.plan-note a:hover {
+  color: var(--accent);
+}
+
 /* ===== Yetkinlikler ===== */
 .skill-grid {
   display: grid;
@@ -1081,6 +1176,10 @@ h2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .plan-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .case,
   .case-reverse {
     grid-template-columns: minmax(0, 1fr);
@@ -1091,7 +1190,7 @@ h2 {
   }
 }
 
-@media (max-width: 860px) {
+@media (max-width: 960px) {
   .menu-btn {
     display: inline-block;
   }
@@ -1125,7 +1224,9 @@ h2 {
     font-size: 16px;
     border-radius: 12px;
   }
+}
 
+@media (max-width: 860px) {
   .hero {
     padding-top: 104px;
   }
@@ -1207,7 +1308,8 @@ h2 {
     margin-bottom: 18px;
   }
 
-  .focus-grid {
+  .focus-grid,
+  .plan-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 

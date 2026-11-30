@@ -34,6 +34,7 @@
         <a href="#about" data-i18n="nav.about">Hakkımda</a>
         <a href="#projects" data-i18n="nav.projects">Projeler</a>
         <a href="#future" data-i18n="nav.future">Gelecek</a>
+        <a href="#experience" data-i18n="nav.experience">Deneyim</a>
         <a href="#skills" data-i18n="nav.skills">Yetkinlikler</a>
         <a href="#contact" data-i18n="nav.contact">İletişim</a>
       </nav>
@@ -151,8 +152,11 @@
         <!-- PROJE 1: AR NAVİGASYON -->
         <article class="case reveal" aria-labelledby="case1-title">
           <div class="case-media">
-            <figure class="shot shot-main">
-              <img src="assets/img/ar-lokalizasyon.webp" alt="Kütüphane koridorunda AR navigasyon: Localization Success ve 6 m kaldı göstergesi" width="1178" height="541" loading="lazy" />
+            <figure class="shot shot-main shot-video">
+              <video controls preload="none" playsinline muted poster="assets/img/ar-demo-poster.webp" width="1280" height="592" aria-label="AR navigasyon demo videosu">
+                <source src="assets/video/ar-kutuphane-demo.mp4" type="video/mp4" />
+              </video>
+              <figcaption><span class="demo-dot" aria-hidden="true"></span><span data-i18n="case1.videoCaption">Demo: girişten 43-44 numaralı rafa kadar canlı yönlendirme (51 sn)</span></figcaption>
             </figure>
             <figure class="shot">
               <img src="assets/img/ar-rota.webp" alt="Dijital ikiz üzerinde raf numaralı rota görünümü" width="1174" height="377" loading="lazy" />
@@ -415,12 +419,100 @@
       </div>
     </section>
 
+    <!-- DENEYİM VE SERTİFİKALAR -->
+    <section id="experience" class="section">
+      <div class="container">
+
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="exp.kicker">04 — Deneyim</p>
+          <h2 data-i18n="exp.title">Deneyim ve sertifikalar</h2>
+        </div>
+
+        <div class="exp-grid">
+          <div class="exp-col reveal">
+            <h3 class="exp-heading" data-i18n="exp.rolesTitle">Görevler</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <p class="timeline-meta" data-i18n="exp.role2.meta">Ekim 2026 – devam ediyor</p>
+                <h4 data-i18n="exp.role2.title">Mobil Uygulama Sorumlusu</h4>
+                <p class="timeline-org" data-i18n="exp.role2.org">Kampüs Bildirim Sistemi · 7 kişilik proje ekibi</p>
+                <p data-i18n="exp.role2.text">Flutter ile Android uygulamasını geliştiriyorum; pull request ve kod incelemesi süreciyle ekiple birlikte çalışıyorum.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <p class="timeline-meta" data-i18n="exp.role1.meta">Yaklaşık 2 yıl</p>
+                <h4 data-i18n="exp.role1.title">Sosyal Medya Sorumlusu</h4>
+                <p class="timeline-org" data-i18n="exp.role1.org">İSTE E-Spor Topluluğu</p>
+                <p data-i18n="exp.role1.text">Topluluğun sosyal medya hesaplarını yönettim; etkinlik ve tanıtım içeriklerini hazırladım.</p>
+                <figure class="timeline-video">
+                  <video controls preload="none" playsinline poster="assets/img/espor-poster.webp" width="1024" height="576">
+                    <source src="assets/video/espor-etkinlik.mp4" type="video/mp4" />
+                  </video>
+                  <figcaption data-i18n="exp.role1.video">Hazırladığım içerikten bir örnek: topluluk etkinliği tanıtım videosu (22 sn).</figcaption>
+                </figure>
+              </li>
+            </ol>
+          </div>
+
+          <div class="exp-col reveal">
+            <h3 class="exp-heading" data-i18n="exp.certsTitle">Sertifikalar</h3>
+            <ul class="cert-grid">
+              <li>
+                <button class="cert-card" type="button" data-cert="assets/img/sertifika-iccw.webp">
+                  <img src="assets/img/sertifika-iccw.webp" alt="" width="1400" height="990" loading="lazy" />
+                  <span class="cert-info">
+                    <strong data-i18n="cert1.title">Siber Güvenlik Uzmanlığı Eğitimi</strong>
+                    <span data-i18n="cert1.meta">OZZ Academy · ICCW · 170 saat · 2026</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="cert-card" type="button" data-cert="assets/img/sertifika-siber-vatan.webp">
+                  <img src="assets/img/sertifika-siber-vatan.webp" alt="" width="1200" height="851" loading="lazy" />
+                  <span class="cert-info">
+                    <strong data-i18n="cert2.title">Türkiye Siber Vatan Programı</strong>
+                    <span data-i18n="cert2.meta">Sanayi ve Teknoloji Bakanlığı · Kalkınma Ajansları · 2026</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="cert-card" type="button" data-cert="assets/img/sertifika-mudanya.webp">
+                  <img src="assets/img/sertifika-mudanya.webp" alt="" width="1400" height="990" loading="lazy" />
+                  <span class="cert-info">
+                    <strong data-i18n="cert3.title">Siber Güvenlik ve Bilgisayar Ağları Eğitimi</strong>
+                    <span data-i18n="cert3.meta">Mudanya Üniversitesi SEM · 120 saat · 2025</span>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="cert-card" type="button" data-cert="assets/img/sertifika-canva.webp">
+                  <img src="assets/img/sertifika-canva.webp" alt="" width="1190" height="848" loading="lazy" />
+                  <span class="cert-info">
+                    <strong data-i18n="cert4.title">Canva Eğitimi</strong>
+                    <span data-i18n="cert4.meta">Etkin Kampüs · Katılım · 2025</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+            <p class="cert-hint" data-i18n="exp.certHint">Sertifikayı büyütmek için üzerine tıkla. Kimlik numaraları gizlenmiştir.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <dialog class="cert-dialog" id="certDialog" aria-label="Sertifika">
+      <button class="cert-close" type="button" id="certClose" aria-label="Kapat">×</button>
+      <img id="certDialogImg" src="" alt="" />
+    </dialog>
+
     <!-- YETKİNLİKLER -->
     <section id="skills" class="section">
       <div class="container">
 
         <div class="section-head reveal">
-          <p class="kicker" data-i18n="skills.kicker">04 — Yetkinlikler</p>
+          <p class="kicker" data-i18n="skills.kicker">05 — Yetkinlikler</p>
           <h2 data-i18n="skills.title">Araç kutusu</h2>
         </div>
 
@@ -452,7 +544,7 @@
     <section id="contact" class="section">
       <div class="container">
         <div class="contact-card reveal">
-          <p class="kicker" data-i18n="contact.kicker">05 — İletişim</p>
+          <p class="kicker" data-i18n="contact.kicker">06 — İletişim</p>
           <h2 data-i18n="contact.title">Birlikte bir şey üretelim.</h2>
           <p data-i18n="contact.text">Staj, proje ya da sadece bir fikir için bana yazabilirsin; en kısa sürede dönüş yaparım.</p>
 

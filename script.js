@@ -41,6 +41,7 @@ const en = {
 
   "case1.badge": "Augmented Reality",
   "case1.meta": "June 2026 · team of 2",
+  "case1.videoCaption": "Demo: live guidance from the entrance to shelf 43-44 (51 s)",
   "case1.title": "AR Indoor Navigation for the ISTE Library",
   "case1.lead": "A Unity-based AR app that guides visitors to the shelf they are looking for through the phone camera, in a library where GPS doesn't work indoors.",
   "label.problem": "Problem",
@@ -123,7 +124,31 @@ const en = {
   "future.tagRetail": "Retail",
   "future.note": "Photos: <a href=\"https://unsplash.com/photos/1cpiF66YKZU\" target=\"_blank\" rel=\"noopener\">Rob Wilson</a>, <a href=\"https://unsplash.com/photos/OmeKfkZIThI\" target=\"_blank\" rel=\"noopener\">Maria Vasiliki Kassou</a> and <a href=\"https://unsplash.com/photos/9XYBGmatejg\" target=\"_blank\" rel=\"noopener\">Joshua Wilson</a> / Unsplash.",
 
-  "skills.kicker": "04 — Skills",
+  "nav.experience": "Experience",
+  "exp.kicker": "04 — Experience",
+  "exp.title": "Experience & certificates",
+  "exp.rolesTitle": "Roles",
+  "exp.role2.meta": "Oct 2026 – present",
+  "exp.role2.title": "Mobile App Lead",
+  "exp.role2.org": "Campus Issue Reporting System · 7-person project team",
+  "exp.role2.text": "I develop the Android app with Flutter and work with the team through pull requests and code review.",
+  "exp.role1.meta": "About 2 years",
+  "exp.role1.title": "Social Media Manager",
+  "exp.role1.org": "ISTE Esports Club",
+  "exp.role1.text": "I managed the club's social media accounts and created event and promotional content.",
+  "exp.role1.video": "A sample of my work: a promo video for a club event (22 s).",
+  "exp.certsTitle": "Certificates",
+  "cert1.title": "Cyber Security Expertise Training",
+  "cert1.meta": "OZZ Academy · ICCW · 170 hours · 2026",
+  "cert2.title": "Türkiye Cyber Homeland Program",
+  "cert2.meta": "Ministry of Industry and Technology · Development Agencies · 2026",
+  "cert3.title": "Cyber Security & Computer Networks Training",
+  "cert3.meta": "Mudanya University Continuing Education Center · 120 hours · 2025",
+  "cert4.title": "Canva Training",
+  "cert4.meta": "Etkin Kampüs · Participation · 2025",
+  "exp.certHint": "Click a certificate to enlarge it. ID numbers have been hidden.",
+
+  "skills.kicker": "05 — Skills",
   "skills.title": "Toolbox",
   "skills.g1": "Development",
   "skills.g2": "UX & Research",
@@ -135,7 +160,7 @@ const en = {
   "skills.t5": "Network security",
   "skills.t6": "Digital strategy",
 
-  "contact.kicker": "05 — Contact",
+  "contact.kicker": "06 — Contact",
   "contact.title": "Let's build something together.",
   "contact.text": "Write to me about an internship, a project or just an idea; I'll get back to you as soon as I can.",
   "footer.top": "Back to top ↑"
@@ -260,6 +285,27 @@ if ("IntersectionObserver" in window) {
     { passive: true }
   );
 }
+
+// ===== Sertifika büyütme =====
+const certDialog = document.getElementById("certDialog");
+const certDialogImg = document.getElementById("certDialogImg");
+
+document.querySelectorAll("[data-cert]").forEach((card) => {
+  card.addEventListener("click", () => {
+    certDialogImg.src = card.dataset.cert;
+    certDialogImg.alt = card.querySelector("strong").textContent;
+    if (typeof certDialog.showModal === "function") {
+      certDialog.showModal();
+    } else {
+      window.open(card.dataset.cert, "_blank", "noopener");
+    }
+  });
+});
+
+document.getElementById("certClose").addEventListener("click", () => certDialog.close());
+certDialog.addEventListener("click", (event) => {
+  if (event.target === certDialog) certDialog.close();
+});
 
 // ===== Yıl =====
 document.getElementById("year").textContent = new Date().getFullYear();
